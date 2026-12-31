@@ -3,393 +3,535 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy — SEO TOP AUDIT (Android)</title>
-  <meta name="description" content="Official Privacy Policy for the SEO TOP AUDIT Android application by Deriex Studio." />
+  <title>Privacy Policy — SEO TOP AUDIT</title>
+  <meta name="description" content="Official Privacy Policy for SEO TOP AUDIT for Android, published under the display name Deriex Studio." />
+  <link rel="icon" type="image/png" href="./seo-top-audit-icon.png" />
   <style>
     :root {
-      --bg: #070f22;
-      --surface: #0d1a36;
-      --border: #1e3a66;
-      --text: #e2e8f0;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-soft: rgba(56, 189, 248, 0.12);
-      --green: #86efac;
-      --green-soft: rgba(34, 197, 94, 0.12);
-      --amber: #fde68a;
-      --amber-soft: rgba(245, 158, 11, 0.12);
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-soft: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --body: #334155;
+      --muted: #64748b;
+      --navy: #0a142b;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --radius: 14px;
     }
-    * { box-sizing: border-box; }
+
+    *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
-      background: radial-gradient(circle at 50% 0%, #10244d 0%, var(--bg) 52%);
-      color: var(--text);
-      line-height: 1.68;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--body);
+      line-height: 1.72;
       font-size: 16px;
+      -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 28px 18px 64px;
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.15s ease;
     }
-    header.hero {
+    a:hover, a:focus-visible {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    /* Top Brand Bar */
+    .topbar {
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px 24px;
-      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
     }
     .brand {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--navy);
+      text-decoration: none;
+    }
+    .brand:hover { text-decoration: none; }
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      display: block;
+    }
+    .brand-name {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+    .brand-tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      color: var(--accent);
+      text-transform: uppercase;
+      line-height: 1.2;
+    }
+    .badge-doc {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 44px 24px 36px;
+    }
+    .hero-eyebrow {
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 1.6px;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
       color: var(--accent);
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
-    h1 {
-      margin: 0 0 10px;
-      font-size: clamp(24px, 4vw, 34px);
-      line-height: 1.2;
-      color: #f8fafc;
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(30px, 4.5vw, 44px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.12;
+      color: var(--navy);
     }
-    .meta {
+    .hero-lead {
+      max-width: 68ch;
+      margin: 0 0 20px;
+      font-size: 17px;
+      color: var(--body);
+    }
+    .hero-meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 18px;
+      gap: 10px 24px;
       font-size: 13px;
       color: var(--muted);
-      margin-top: 12px;
     }
-    .meta strong { color: var(--text); }
+    .hero-meta strong { color: var(--navy); }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 26px;
+    }
+    .highlight {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .highlight-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+    .highlight-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    /* Main Layout */
+    .layout {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 24px 72px;
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    /* Sidebar TOC */
     nav.toc {
+      position: sticky;
+      top: 24px;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px 20px;
-      margin-bottom: 20px;
+      border-radius: var(--radius);
+      padding: 18px 18px 16px;
     }
-    nav.toc h2 {
-      margin: 0 0 10px;
-      font-size: 13px;
+    .toc-title {
+      margin: 0 0 12px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
       text-transform: uppercase;
-      letter-spacing: 1px;
       color: var(--muted);
     }
     nav.toc ol {
+      list-style: decimal;
       margin: 0;
-      padding-left: 20px;
-      columns: 2;
-      column-gap: 24px;
-      font-size: 14px;
+      padding: 0 0 0 20px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
     }
-    nav.toc li { margin: 4px 0; break-inside: avoid; }
-    section.card {
+    nav.toc li { margin: 2px 0; }
+    nav.toc li::marker { color: var(--muted); }
+    nav.toc a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--body);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    nav.toc a:hover, nav.toc a:focus-visible {
+      background: var(--accent-soft);
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Article Content */
+    article.policy {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px 24px;
-      margin-bottom: 16px;
+      border-radius: var(--radius);
+      padding: 36px 40px;
     }
-    section.card h2 {
-      margin: 0 0 12px;
-      font-size: 20px;
-      color: #f8fafc;
-      border-bottom: 1px solid rgba(30, 58, 102, 0.7);
-      padding-bottom: 8px;
+    article.policy section {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 24px;
     }
-    section.card h3 {
+    article.policy section:first-child { padding-top: 0; }
+    article.policy section:last-child { padding-bottom: 0; border-bottom: none; }
+
+    article.policy h2 {
+      margin: 0 0 14px;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+    article.policy h3 {
       margin: 18px 0 8px;
       font-size: 16px;
-      color: #f1f5f9;
+      font-weight: 700;
+      color: var(--navy);
     }
-    p { margin: 0 0 12px; color: var(--text); }
-    p:last-child { margin-bottom: 0; }
-    ul { margin: 8px 0 12px; padding-left: 22px; }
-    li { margin: 5px 0; }
+    article.policy p {
+      margin: 0 0 12px;
+      max-width: 72ch;
+    }
+    article.policy p:last-child { margin-bottom: 0; }
+    article.policy ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      max-width: 72ch;
+    }
+    article.policy li { margin: 6px 0; }
+
     code {
-      background: rgba(15, 23, 42, 0.85);
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      border-radius: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.87em;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--navy);
       padding: 1px 6px;
-      font-size: 0.88em;
-      color: #7dd3fc;
+      border-radius: 5px;
       word-break: break-word;
     }
+
     .callout {
-      border-radius: 10px;
-      padding: 12px 14px;
-      margin: 12px 0;
-      font-size: 14px;
-    }
-    .callout-info {
       background: var(--accent-soft);
-      border: 1px solid rgba(56, 189, 248, 0.35);
+      border: 1px solid var(--accent-border);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      font-size: 14.5px;
+      color: var(--navy);
+      max-width: 72ch;
     }
-    .callout-good {
-      background: var(--green-soft);
-      border: 1px solid rgba(34, 197, 94, 0.35);
-      color: #dcfce7;
-    }
-    .callout-warn {
-      background: var(--amber-soft);
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      color: #fef3c7;
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
     }
     table {
       width: 100%;
       border-collapse: collapse;
-      margin: 12px 0;
       font-size: 14px;
-    }
-    th, td {
       text-align: left;
-      padding: 9px 10px;
-      border-bottom: 1px solid rgba(30, 58, 102, 0.7);
-      vertical-align: top;
     }
     th {
-      color: var(--accent);
+      background: var(--surface-soft);
+      color: var(--navy);
+      font-weight: 700;
       font-size: 12px;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
+      letter-spacing: 0.5px;
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
     }
-    footer {
-      text-align: center;
+    td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--body);
+    }
+    tr:last-child td { border-bottom: none; }
+
+    /* Footer */
+    footer.site-footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 26px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.5px;
       color: var(--muted);
-      font-size: 13px;
-      margin-top: 28px;
-      padding-top: 18px;
-      border-top: 1px solid rgba(30, 58, 102, 0.6);
     }
-    @media (max-width: 640px) {
-      .container { padding: 16px 12px 48px; }
-      header.hero, section.card { padding: 18px 16px; }
-      nav.toc ol { columns: 1; }
-      table { font-size: 13px; }
+    .footer-inner strong { color: var(--navy); }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .layout { grid-template-columns: 1fr; gap: 20px; padding: 20px 18px 52px; }
+      nav.toc { position: static; }
+      nav.toc ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; }
+      article.policy { padding: 24px 22px; }
+    }
+    @media (max-width: 560px) {
+      .topbar-inner, .hero-inner, .layout, .footer-inner { padding-left: 16px; padding-right: 16px; }
+      .badge-doc { display: none; }
+      .highlights { grid-template-columns: 1fr; }
+      nav.toc ol { grid-template-columns: 1fr; }
+      article.policy { padding: 20px 16px; }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header class="hero">
-      <div class="brand">SEO TOP AUDIT &middot; CRAWL &middot; ANALYZE &middot; OPTIMIZE</div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="SEO TOP AUDIT Privacy Policy">
+        <img src="./seo-top-audit-icon.png" alt="SEO TOP AUDIT logo" width="36" height="36" />
+        <div>
+          <div class="brand-name">SEO TOP AUDIT</div>
+          <div class="brand-tag">Crawl &middot; Analyze &middot; Optimize</div>
+        </div>
+      </a>
+      <span class="badge-doc">Official Privacy Policy</span>
+    </div>
+  </header>
+
+  <div class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">Legal &amp; Privacy</div>
       <h1>Privacy Policy</h1>
-      <p style="color: var(--muted); margin: 0;">
-        Privacy practices for the <strong>SEO TOP AUDIT</strong> Android application, developed and published under the display name <strong>Deriex Studio</strong>.
+      <p class="hero-lead">
+        SEO TOP AUDIT is a free mobile SEO auditing app that lets you analyze websites directly from your Android device. This page explains clearly what stays on your phone and how third-party advertising services handle data.
       </p>
-      <div class="meta">
-        <span><strong>Package:</strong> <code>com.tamejjou.seotopaudit</code></span>
+      <div class="hero-meta">
+        <span><strong>Application:</strong> SEO TOP AUDIT (<code>com.tamejjou.seotopaudit</code>)</span>
         <span><strong>Developer:</strong> Deriex Studio</span>
         <span><strong>Last Updated:</strong> December 31, 2026</span>
       </div>
-    </header>
 
+      <div class="highlights" aria-label="Privacy summary">
+        <div class="highlight">
+          <div class="highlight-label">Free to Use</div>
+          <div class="highlight-desc">No subscription or paid account required.</div>
+        </div>
+        <div class="highlight">
+          <div class="highlight-label">No Sign-In</div>
+          <div class="highlight-desc">No account registration or personal profile.</div>
+        </div>
+        <div class="highlight">
+          <div class="highlight-label">Local-First Audits</div>
+          <div class="highlight-desc">All crawl data and reports stay on your device.</div>
+        </div>
+        <div class="highlight">
+          <div class="highlight-label">No Data Sold</div>
+          <div class="highlight-desc">Deriex Studio does not sell personal data.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="layout">
     <nav class="toc" aria-label="Table of contents">
-      <h2>Contents</h2>
+      <div class="toc-title">On This Page</div>
       <ol>
         <li><a href="#overview">Overview</a></li>
-        <li><a href="#local-data">Information Processed Locally</a></li>
-        <li><a href="#network">Direct Network Connections</a></li>
-        <li><a href="#permissions">Permissions</a></li>
+        <li><a href="#local-data">Local Data Processing</a></li>
         <li><a href="#advertising">Advertising (Google AdMob)</a></li>
-        <li><a href="#consent">EEA, UK &amp; Switzerland Notice</a></li>
-        <li><a href="#sharing">Data Sharing &amp; Exports</a></li>
-        <li><a href="#retention">Retention &amp; Deletion</a></li>
-        <li><a href="#children">Children&rsquo;s Privacy</a></li>
-        <li><a href="#security">Security</a></li>
-        <li><a href="#changes">Changes to This Policy</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#permissions">Permissions &amp; Security</a></li>
+        <li><a href="#consent">Regional Consent (UMP)</a></li>
+        <li><a href="#retention">Retention, Deletion &amp; Children</a></li>
+        <li><a href="#updates">Updates &amp; Contact</a></li>
       </ol>
     </nav>
 
-    <section class="card" id="overview">
-      <h2>1. Overview</h2>
-      <p>
-        This Privacy Policy explains how <strong>SEO TOP AUDIT</strong> for Android (&ldquo;the App&rdquo;) handles information when you install and use the App.
-      </p>
-      <p>
-        SEO TOP AUDIT is a <strong>free, local-first</strong> technical SEO auditing tool. Website crawling, diagnostic analysis, Health Score calculation, report generation, and audit history storage are performed directly on your Android device without a developer-operated backend server.
-      </p>
-      <div class="callout callout-good">
-        The App does <strong>not</strong> require user accounts, login, or registration, and does <strong>not</strong> include Firebase, Google Analytics, Sentry, Crashlytics, or developer telemetry SDKs.
-      </div>
-    </section>
+    <article class="policy">
+      <section id="overview">
+        <h2>1. Overview</h2>
+        <p>
+          <strong>SEO TOP AUDIT</strong> is a free Android application published under the display name <strong>Deriex Studio</strong>. Users can enter a website URL and analyze technical SEO issues directly from their phone.
+        </p>
+        <div class="callout">
+          No account registration or sign-in is required. The app does not ask users for personal profile information, and Deriex Studio does not sell users&rsquo; personal data.
+        </div>
+      </section>
 
-    <section class="card" id="local-data">
-      <h2>2. Information Processed Locally by the App</h2>
-      <p>
-        All audit data you create stays inside the App&rsquo;s private storage on your Android device. Android auto-backup is disabled (<code>allowBackup="false"</code>).
-      </p>
-      <ul>
-        <li><strong>Website URLs and Crawl Results:</strong> URLs you enter for auditing, fetched HTML/metadata, discovered links, HTTP/TLS/DNS diagnostic results, findings, and Health Scores are stored in a local SQLite database on your device.</li>
-        <li><strong>Generated Reports and Exports:</strong> Client PDF reports, Developer PDF reports, and data export files (<code>CSV</code>, <code>TSV</code>, <code>JSON</code>, <code>HTML</code>, and <code>XLSX</code>) are saved locally inside the App&rsquo;s private <code>reports</code> and <code>exports</code> directories.</li>
-        <li><strong>Preferences and Local State:</strong> Crawl settings and temporary in-app report viewing entitlement timestamps are stored locally in WebView storage (<code>localStorage</code>).</li>
-        <li><strong>Cache and Logs:</strong> Temporary runtime cache and local log files remain on your device.</li>
-      </ul>
-      <p>
-        <strong>Deriex Studio does not receive, store, or have access to the websites you audit, your crawl results, or your generated reports.</strong>
-      </p>
-    </section>
+      <section id="local-data">
+        <h2>2. Local Data Processing</h2>
+        <p>
+          All SEO audits run locally on your device. Submitted URLs, crawl results, Health Scores, SQLite audit history, generated PDF reports, data exports (<code>CSV</code>, <code>TSV</code>, <code>JSON</code>, <code>HTML</code>, and <code>XLSX</code>), temporary cache, and app preferences are stored inside the app&rsquo;s private storage (<code>allowBackup="false"</code>).
+        </p>
+        <p>
+          Deriex Studio operates no backend server and does not collect, receive, or store your audit history, reports, or personal data. The app does not include Firebase, Google Analytics, Sentry, or Crashlytics.
+        </p>
+        <h3>Direct Network Requests During Audits</h3>
+        <ul>
+          <li><strong>Target Websites:</strong> Your device connects directly to the website URL you submit using User-Agent <code>SEOTopAudit/2.0 (Android)</code>. HTTPS audits verify TLS certificates using the bundled root certificate store (<code>certifi</code>).</li>
+          <li><strong>DNS SPF Checks:</strong> For SPF DNS TXT diagnostics, your device may send a standard unencrypted DNS TXT query containing the audited <strong>domain name only</strong> (not full URLs or page content) to Cloudflare DNS (<code>1.1.1.1</code>) or Google DNS (<code>8.8.8.8</code>).</li>
+        </ul>
+      </section>
 
-    <section class="card" id="network">
-      <h2>3. Direct Network Connections Made During SEO Audits</h2>
-      <p>
-        To perform an audit, your device connects directly to external servers:
-      </p>
-      <ul>
-        <li>
-          <strong>Target Websites You Submit:</strong> The App fetches pages, <code>robots.txt</code>, sitemaps, optional <code>llms.txt</code>, custom 404 probes, and TLS certificate metadata directly from the website you enter, using the User-Agent <code>SEOTopAudit/2.0 (Android)</code>. HTTPS connections verify TLS certificates using the bundled root CA store (<code>certifi</code>). If you explicitly submit an <code>http://</code> URL, that request uses unencrypted HTTP by protocol.
-        </li>
-        <li>
-          <strong>Public DNS Resolvers (SPF Record Check):</strong> When performing SPF DNS TXT record diagnostics on Android, the App may send a standard <strong>unencrypted UDP DNS TXT query</strong> containing the <strong>audited domain name only</strong> (not full URLs, query strings, or page content) to public DNS resolvers operated by Cloudflare (<code>1.1.1.1</code>) or Google (<code>8.8.8.8</code>).
-        </li>
-      </ul>
-    </section>
+      <section id="advertising">
+        <h2>3. Advertising (Google AdMob)</h2>
+        <p>
+          SEO TOP AUDIT uses <strong>Google AdMob Rewarded Ads</strong> to keep the app free. Watching a rewarded advertisement unlocks access to gated report and export features. Running audits, viewing audit results, downloading, sharing, and deleting saved reports are always free.
+        </p>
+        <p>
+          While Deriex Studio does not collect personal data directly, the embedded <strong>Google Mobile Ads SDK</strong> may automatically collect and share certain data with Google and its advertising partners for advertising, analytics, and fraud prevention:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Examples</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Device or Other IDs</strong></td>
+                <td>Android Advertising ID (<code>AD_ID</code>)</td>
+                <td>Advertising, analytics, fraud prevention</td>
+              </tr>
+              <tr>
+                <td><strong>Approximate Location</strong></td>
+                <td>Coarse location derived from IP address</td>
+                <td>Advertising, analytics, fraud prevention</td>
+              </tr>
+              <tr>
+                <td><strong>App Interactions</strong></td>
+                <td>Ad impressions, views, and reward events</td>
+                <td>Advertising, analytics, fraud prevention</td>
+              </tr>
+              <tr>
+                <td><strong>Diagnostics</strong></td>
+                <td>SDK crash, latency, and ad-delivery data</td>
+                <td>Analytics, fraud prevention, functionality</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          For more details, review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses data from partner apps</a>, and <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a>. You can reset or delete your Android Advertising ID at any time in <strong>Settings &rarr; Google &rarr; Ads</strong>.
+        </p>
+      </section>
 
-    <section class="card" id="permissions">
-      <h2>4. Permissions</h2>
-      <p>The App itself declares only two Android permissions:</p>
-      <ul>
-        <li><code>INTERNET</code> &mdash; to audit websites you submit and to load advertisements.</li>
-        <li><code>ACCESS_NETWORK_STATE</code> &mdash; to check network connectivity.</li>
-      </ul>
-      <p>
-        The embedded <strong>Google Mobile Ads SDK (AdMob)</strong> automatically merges additional advertising and platform permissions into the installed package: <code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>, <code>WAKE_LOCK</code>, and <code>FOREGROUND_SERVICE</code>.
-      </p>
-      <p>
-        The App does <strong>not</strong> request access to Contacts, Camera, Microphone, precise Location, Phone Number, or SMS.
-      </p>
-    </section>
+      <section id="permissions">
+        <h2>4. Permissions &amp; Security</h2>
+        <p>
+          The app itself declares only <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>. The Google Mobile Ads SDK automatically merges advertising and platform permissions (<code>AD_ID</code>, AdServices permissions, <code>WAKE_LOCK</code>, and <code>FOREGROUND_SERVICE</code>). The app does not request Contacts, Camera, Microphone, precise Location, or SMS.
+        </p>
+        <p>
+          Android platform cleartext HTTP traffic is disabled (<code>usesCleartextTraffic="false"</code>), shared files use Android&rsquo;s scoped <code>FileProvider</code>, and in-app HTML previews run inside a sandboxed viewer with JavaScript execution and local file access disabled.
+        </p>
+      </section>
 
-    <section class="card" id="advertising">
-      <h2>5. Advertising (Google Mobile Ads / AdMob)</h2>
-      <p>
-        SEO TOP AUDIT is free to install and uses <strong>Google Mobile Ads (AdMob)</strong> to serve <strong>rewarded video advertisements</strong>. The App does not use banner, interstitial, or app-open advertisements.
-      </p>
+      <section id="consent">
+        <h2>5. Regional Consent (Google UMP)</h2>
+        <p>
+          SEO TOP AUDIT integrates <strong>Google&rsquo;s User Messaging Platform (UMP)</strong> SDK to present consent and privacy choices where required in the European Economic Area (EEA), the United Kingdom, Switzerland, and other applicable regions (such as eligible US state privacy messages configured in AdMob).
+        </p>
+        <p>
+          Personalized ads are not requested before required consent is obtained. Users in applicable regions can revisit or update their choices at any time via <strong>Privacy Choices</strong> inside the app.
+        </p>
+      </section>
 
-      <h3>How Rewarded Ads Are Used in the Current Version</h3>
-      <ul>
-        <li><strong>Gated Features:</strong> In the current version of the App, watching a rewarded advertisement is required to generate new report and data export files (<code>Client PDF</code>, <code>Developer PDF</code>, <code>CSV</code>, <code>TSV</code>, <code>JSON</code>, <code>HTML</code>, and <code>XLSX</code>) and to unlock temporary in-app viewing (<code>VIEW</code>) access for a saved report.</li>
-        <li><strong>Always Free Actions:</strong> Running SEO audits, viewing audit results/findings/modules/history, and using <strong>DOWNLOAD</strong>, <strong>SHARE</strong>, and <strong>DELETE</strong> on saved reports <strong>never</strong> require watching an advertisement.</li>
-      </ul>
+      <section id="retention">
+        <h2>6. Retention, Deletion &amp; Children&rsquo;s Privacy</h2>
+        <p>
+          Local audits, saved reports, exports, cache, and preferences stay on your device until you delete them inside the app, clear app storage in Android Settings, or uninstall the app. Data processed by Google AdMob is retained and managed according to Google&rsquo;s privacy policy.
+        </p>
+        <p>
+          SEO TOP AUDIT is a technical auditing tool intended for website owners and developers and is not directed to children under the age of 13 (or the applicable minimum age in your jurisdiction).
+        </p>
+      </section>
 
-      <h3>Data Collected by Google Mobile Ads SDK</h3>
-      <p>
-        While Deriex Studio does not collect personal data directly, the <strong>Google Mobile Ads SDK</strong> may automatically collect and share certain data categories with Google and its advertising partners for advertising, analytics, fraud prevention, and security purposes, as described in Google&rsquo;s official SDK disclosures:
-      </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Data Category</th>
-            <th>Examples</th>
-            <th>Purpose</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Device or Other IDs</strong></td>
-            <td>Android Advertising ID (<code>AD_ID</code>)</td>
-            <td>Advertising, analytics, fraud prevention</td>
-          </tr>
-          <tr>
-            <td><strong>Approximate Location</strong></td>
-            <td>Coarse location derived from IP address</td>
-            <td>Advertising, analytics, fraud prevention</td>
-          </tr>
-          <tr>
-            <td><strong>App Interactions</strong></td>
-            <td>Ad impressions, views, clicks, reward events</td>
-            <td>Advertising, analytics, fraud prevention</td>
-          </tr>
-          <tr>
-            <td><strong>Diagnostics &amp; Performance</strong></td>
-            <td>SDK crash logs, latency, delivery diagnostics</td>
-            <td>Analytics, fraud prevention, app functionality</td>
-          </tr>
-        </tbody>
-      </table>
-      <p>For details on how Google collects and processes data via AdMob, see:</p>
-      <ul>
-        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
-        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Sites or Apps That Use Our Services</a></li>
-        <li><a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads &amp; Advertising Controls</a></li>
-      </ul>
-      <p>
-        You can reset or delete your Android Advertising ID at any time in your device&rsquo;s <strong>Settings &rarr; Google &rarr; Ads</strong> (or equivalent privacy settings).
-      </p>
-    </section>
+      <section id="updates">
+        <h2>7. Updates &amp; Contact</h2>
+        <p>
+          Updates to this Privacy Policy will be posted on this page with a revised <strong>Last Updated</strong> date.
+        </p>
+        <p>
+          For privacy questions regarding <strong>SEO TOP AUDIT</strong>, published under the display name <strong>Deriex Studio</strong>, please open an issue at:
+          <a href="https://github.com/tamejjou-oty/seo-top-audit-privacy/issues" target="_blank" rel="noopener noreferrer">github.com/tamejjou-oty/seo-top-audit-privacy/issues</a>.
+        </p>
+        <div class="callout">
+          <strong>Public Issue Notice:</strong> GitHub Issues are publicly visible. Please do <strong>not</strong> post personal, confidential, or sensitive information (such as private URLs, account credentials, or full audit reports) when opening an issue.
+        </div>
+      </section>
+    </article>
+  </main>
 
-    <section class="card" id="consent">
-      <h2>6. European Economic Area (EEA), UK, and Switzerland Notice</h2>
-      <div class="callout callout-warn">
-        Google&rsquo;s EU User Consent Policy requires a Google-certified Consent Management Platform (CMP), such as Google&rsquo;s User Messaging Platform (UMP), before serving production ads to users in the EEA, UK, and Switzerland. A UMP/CMP consent flow is <strong>not yet implemented</strong> in the current development build of the App and will be addressed prior to production release targeting those regions.
-      </div>
-    </section>
-
-    <section class="card" id="sharing">
-      <h2>7. Data Sharing and User-Initiated Exports</h2>
-      <ul>
-        <li><strong>Developer Sharing:</strong> Deriex Studio has no backend server and does not sell or share your personal data or audit reports.</li>
-        <li><strong>Third-Party Ad SDK:</strong> Google Mobile Ads SDK may share advertising-related data with Google and its ad partners as noted in Section 5.</li>
-        <li><strong>User-Initiated Actions:</strong> When you tap <strong>SHARE</strong> or <strong>DOWNLOAD</strong>, the selected file is sent only to the app or folder you choose via Android&rsquo;s <code>FileProvider</code> or Storage Access Framework (<code>ACTION_CREATE_DOCUMENT</code>).</li>
-      </ul>
-    </section>
-
-    <section class="card" id="retention">
-      <h2>8. Data Retention and Deletion</h2>
-      <ul>
-        <li><strong>Local App Data:</strong> Audits, saved reports, exports, cache, and preferences remain on your device until you delete them using the App&rsquo;s <strong>DELETE</strong> or <strong>Clear Temporary Cache</strong> controls, clear the App&rsquo;s storage in Android Settings, or uninstall the App.</li>
-        <li><strong>Independent Deletion:</strong> Deleting a saved report removes that file and its local viewing state without deleting the underlying audit history entry. Deleting an audit removes the audit record from the local database without automatically deleting previously generated report files.</li>
-        <li><strong>Google AdMob Data:</strong> Data collected by the Google Mobile Ads SDK is retained and managed according to Google&rsquo;s privacy policy and retention practices.</li>
-      </ul>
-    </section>
-
-    <section class="card" id="children">
-      <h2>9. Children&rsquo;s Privacy</h2>
-      <p>
-        SEO TOP AUDIT is a technical website auditing tool intended for website owners, developers, and marketing professionals. It is not directed to children under the age of 13 (or the applicable minimum age in your jurisdiction).
-      </p>
-    </section>
-
-    <section class="card" id="security">
-      <h2>10. Security</h2>
-      <ul>
-        <li>Android platform cleartext HTTP traffic is disabled (<code>usesCleartextTraffic="false"</code>).</li>
-        <li>The local Python crawler verifies TLS certificates (<code>verify_ssl=True</code> with <code>certifi</code>) for HTTPS websites.</li>
-        <li>File sharing uses Android <code>FileProvider</code> restricted strictly to private <code>reports/</code>, <code>exports/</code>, and <code>cache/</code> directories with canonical path-traversal checks.</li>
-        <li>In-app HTML previews run inside a sandboxed <code>&lt;iframe sandbox=""&gt;</code> with JavaScript execution and local file access disabled.</li>
-      </ul>
-      <p>No method of electronic storage or transmission over the internet is 100% secure.</p>
-    </section>
-
-    <section class="card" id="changes">
-      <h2>11. Changes to This Policy</h2>
-      <p>
-        This Privacy Policy may be updated from time to time. Any updates will be published at this same URL with a revised <strong>Last Updated</strong> date.
-      </p>
-    </section>
-
-    <section class="card" id="contact">
-      <h2>12. Contact</h2>
-      <p>
-        For privacy questions regarding <strong>SEO TOP AUDIT</strong> (Android), published under the display name <strong>Deriex Studio</strong>, please open an issue in the public privacy repository:
-      </p>
-      <p>
-        <a href="https://github.com/tamejjou-oty/seo-top-audit-privacy/issues" target="_blank" rel="noopener noreferrer">
-          https://github.com/tamejjou-oty/seo-top-audit-privacy/issues
-        </a>
-      </p>
-    </section>
-
-    <footer>
-      &copy; 2026 Deriex Studio &middot; SEO TOP AUDIT Privacy Policy &middot; Hosted on GitHub Pages
-    </footer>
-  </div>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 <strong>Deriex Studio</strong> &middot; SEO TOP AUDIT Privacy Policy</span>
+      <span><code>com.tamejjou.seotopaudit</code> &middot; English</span>
+    </div>
+  </footer>
 </body>
 </html>
